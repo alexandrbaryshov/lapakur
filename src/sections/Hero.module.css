@@ -209,15 +209,15 @@
     mask-position: calc((756 - 99 - 888 * 8 / 1200) * var(--cpx)) calc((215 - 307 - 888 * 8 / 1200) * var(--cpx));
   }
 
-  /* две строки, базовые линии 732 и 793; кегль — по ширине строк макета (597 px) */
+  /* Слоган заканчивается до рамки фото, с запасом в 24 px макета. */
   .tagline {
     position: absolute;
     left: calc(99 * var(--cpx));
     top: calc(685 * var(--cpx));
     margin: 0;
-    font-size: calc(51 * var(--cpx));
+    max-inline-size: calc((756 - 99 - 24) * var(--cpx) - var(--hero-frame-gap));
+    font-size: calc(39 * var(--cpx));
     line-height: calc(61 * var(--cpx));
-    white-space: nowrap;
   }
 
   .break {

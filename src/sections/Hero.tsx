@@ -161,8 +161,8 @@ export function Hero() {
       </div>
 
       <p className={styles.tagline}>
-        Студия комфорт класса <br className={styles.break} />
-        груминга в Чебоксарах
+        Студия груминга <br />
+        Комфорт класса в Чебоксарах.
       </p>
 
       <ul className={styles.services} aria-label="Услуги студии">
